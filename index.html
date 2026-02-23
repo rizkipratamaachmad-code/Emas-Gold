@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Gold Live</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>LIVE GOLD PRICE</h1>
+    <p>Real-Time Global Gold Market</p>
+  </div>
+</section>
+
+<!-- PRICE SECTION -->
+<section class="price-section reveal">
+  <div class="price-card">
+
+    <div id="loading" class="shimmer"></div>
+
+    <div id="price-content" style="display:none;">
+      <h2>Gold (USD / Troy Ounce)</h2>
+      <h1 id="usd-price">$0</h1>
+      <p id="idr-price">Rp 0</p>
+      <p id="indicator"></p>
+    </div>
+
+  </div>
+</section>
+
+<!-- GRAM PRICE -->
+<section class="gram-section reveal">
+  <h2>Harga Emas Per Gram (IDR)</h2>
+  <div class="gram-container" id="gram-container"></div>
+</section>
+
+<!-- CHART -->
+<section class="chart-section reveal">
+  <h2>Live Gold Chart</h2>
+  <canvas id="goldChart"></canvas>
+</section>
+
+<footer>
+  © 2026 Luxury Gold Live Market
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
